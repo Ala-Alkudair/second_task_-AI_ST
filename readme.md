@@ -290,9 +290,12 @@ image, without any machine-learning model — it's pure color-range filtering.
 |---|---|
 | `openCV.ipynb` | The notebook containing all four examples above |
 | `Cat.jpg` | Sample image used in examples 1-3 |
-| `Face.jpg` | Additional sample image |
-| `haarcascade_frontalface_default.xml` | Pretrained Haar cascade model for human face detection |
-| `haarcascade_eye.xml` | Pretrained Haar cascade model for eye detection |
+| `object.jpg` | Sample image used in example 4 (color detection) |
+
+> **Note:** The Haar cascade models (`haarcascade_frontalcatface.xml`,
+> `haarcascade_eye.xml`) are not shipped in this repo. Example 3 loads them
+> directly from OpenCV's own installed data folder via
+> `cv2.data.haarcascades`, so no local `.xml` files are needed.
 
 ## Requirements
 
